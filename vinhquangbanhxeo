@@ -1,0 +1,40 @@
+<img class="image-card" src="https://i.imgur.com/iRk5sXN.jpg" alt="Bánh xèo Việt Nam">
+    </section>
+
+    <section id="nguyenlieu">
+        <h2>Nguyên liệu</h2>
+        <ul>
+            <li>Bột bánh xèo và bột nghệ tạo màu vàng đẹp</li>
+            <li>Tôm, thịt ba chỉ tươi ngon</li>
+            <li>Giá đỗ, hành lá</li>
+            <li>Rau sống: xà lách, diếp cá, cải non,...</li>
+            <li>Nước mắm chua ngọt đặc trưng Việt</li>
+        </ul>
+    </section>
+
+    <section id="video">
+        <h2>Video hướng dẫn làm bánh xèo</h2>
+        <video controls class="image-card">
+            <source src="https://cdn.pixabay.com/vimeo/525226930/pancake-70036.mp4?width=1280" type="video/mp4">
+        </video>
+        <p style="text-align:center;font-style:italic;">Xem và thử ngay tại nhà nhé!</p>
+    </section>
+
+    <section id="lienhe">
+        <h2>Đóng góp ý kiến</h2>
+        <form>
+            <input type="text" placeholder="Họ tên của bạn" required>
+            <input type="email" placeholder="Email liên hệ" required>
+            <textarea rows="4" placeholder="Ý kiến của bạn về bánh xèo?" required></textarea>
+            <button type="submit">Gửi phản hồi</button>
+        </form>
+    </section>
+
+</div>
+
+<footer>
+    © 2025 - Bánh Xèo Việt Nam – Tự hào ẩm thực quê hương 🇻🇳
+</footer>
+
+</body>
+</html>
